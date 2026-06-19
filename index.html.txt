@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Духовные консультации и гадание</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:#fff;
+    line-height:1.6;
+}
+header{
+    background:linear-gradient(135deg,#2b1055,#7597de);
+    text-align:center;
+    padding:80px 20px;
+}
+h1,h2{
+    margin-bottom:20px;
+}
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#ffd700;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+section{
+    padding:60px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:#1e1e1e;
+    padding:25px;
+    border-radius:15px;
+}
+.price{
+    font-size:28px;
+    color:#ffd700;
+}
+.review{
+    background:#1a1a1a;
+    padding:20px;
+    border-left:4px solid #ffd700;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+input,textarea{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+}
+button{
+    padding:15px;
+    border:none;
+    background:#ffd700;
+    cursor:pointer;
+    font-weight:bold;
+}
+footer{
+    background:#000;
+    text-align:center;
+    padding:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Духовные консультации и гадание</h1>
+    <p>Индивидуальные консультации по жизненным вопросам</p>
+    <a href="#form" class="btn">Записаться</a>
+</header>
+
+<section>
+    <h2>Мои услуги</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Расклад на отношения</h3>
+            <p>Разбор текущей ситуации и возможных перспектив.</p>
+        </div>
+
+        <div class="card">
+            <h3>Консультация по будущему</h3>
+            <p>Обсуждение жизненных направлений и вариантов выбора.</p>
+        </div>
+
+        <div class="card">
+            <h3>Личная консультация</h3>
+            <p>Индивидуальная беседа по вашим вопросам.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Стоимость</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Экспресс-консультация</h3>
+            <div class="price">1500 ₽</div>
+            <p>До 20 минут</p>
+        </div>
+
+        <div class="card">
+            <h3>Стандартная консультация</h3>
+            <div class="price">3000 ₽</div>
+            <p>До 60 минут</p>
+        </div>
+
+        <div class="card">
+            <h3>Подробный разбор</h3>
+            <div class="price">5000 ₽</div>
+            <p>До 90 минут</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Отзывы клиентов</h2>
+
+    <div class="review">
+        <p>«Консультация помогла мне взглянуть на ситуацию по-новому.»</p>
+        <strong>— Анна</strong>
+    </div>
+
+    <br>
+
+    <div class="review">
+        <p>«Получила полезные рекомендации и поддержку.»</p>
+        <strong>— Марина</strong>
+    </div>
+
+    <br>
+
+    <div class="review">
+        <p>«Благодарю за внимательное отношение и подробный разговор.»</p>
+        <strong>— Елена</strong>
+    </div>
+</section>
+
+<section id="form">
+    <h2>Оставить заявку</h2>
+
+    <form>
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="Телефон или Telegram" required>
+        <textarea placeholder="Ваш вопрос"></textarea>
+        <button type="submit">Отправить заявку</button>
+    </form>
+</section>
+
+<section>
+    <h2>Контакты</h2>
+
+    <p>Телефон: +7 (900) 000-00-00</p>
+    <p>Telegram: @yourtelegram</p>
+    <p>Email: info@example.com</p>
+</section>
+
+<footer>
+    © 2026 Все права защищены
+</footer>
+
+</body>
+</html>
